@@ -80,7 +80,7 @@
     "blocks": {
       "18366901964589983019": {
         "type": "shopify://apps/ribbon/blocks/grace-gift/01a2509e-1c97-734b-8d47-0f9c4263c9c1",
-        "disabled": false,
+        "disabled": true,
         "settings": {}
       }
     },
