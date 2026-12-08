@@ -78,9 +78,9 @@
     "variant_button_width": "equal-width-buttons",
     "content_for_index": [],
     "blocks": {
-      "18366901964589983019": {
-        "type": "shopify://apps/ribbon/blocks/grace-gift/01a2509e-1c97-734b-8d47-0f9c4263c9c1",
-        "disabled": true,
+      "9776927224996563193": {
+        "type": "shopify://apps/ribbon/blocks/grace-gift/01a25138-6ade-7a0e-b085-237576b9e4b4",
+        "disabled": false,
         "settings": {}
       }
     },
