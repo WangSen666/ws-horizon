@@ -12,6 +12,10 @@
     "main": {
       "type": "product-information",
       "blocks": {
+        "ribbon_beside_rg7rWT": {
+          "type": "shopify://apps/ribbon/blocks/beside/01a25eab-1dbd-7750-81cd-a80e77ffb55f",
+          "settings": {}
+        },
         "media-gallery": {
           "type": "_product-media-gallery",
           "static": true,
@@ -247,10 +251,6 @@
                 "padding-inline-end": 0
               },
               "blocks": {}
-            },
-            "beside_beside_kcrm3G": {
-              "type": "shopify://apps/beside/blocks/beside/01a176c0-937b-7751-af67-2c890d9f5b61",
-              "settings": {}
             }
           },
           "block_order": [
@@ -258,11 +258,13 @@
             "divider_VJhene",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",
-            "text_aEtTtq",
-            "beside_beside_kcrm3G"
+            "text_aEtTtq"
           ]
         }
       },
+      "block_order": [
+        "ribbon_beside_rg7rWT"
+      ],
       "settings": {
         "content_width": "content-center-aligned",
         "desktop_media_position": "left",
