@@ -1090,7 +1090,7 @@
       },
       "name": "t:names.products_editorial",
       "settings": {
-        "collection": "rx-available",
+        "collection": "automated-collection",
         "layout_type": "editorial",
         "carousel_on_mobile": false,
         "max_products": 4,
@@ -1284,7 +1284,7 @@
       },
       "name": "t:names.products_carousel",
       "settings": {
-        "collection": "rx-available",
+        "collection": "automated-collection",
         "layout_type": "carousel",
         "carousel_on_mobile": false,
         "max_products": 6,
