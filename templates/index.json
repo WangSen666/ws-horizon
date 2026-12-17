@@ -551,6 +551,7 @@
       ],
       "name": "t:names.product_hotspots",
       "settings": {
+        "image": "shopify://shop_images/2.webp",
         "toggle_overlay": false,
         "overlay_color": "#00000026",
         "overlay_style": "solid",
