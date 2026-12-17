@@ -357,8 +357,7 @@
             "button_label": "Show Now",
             "button_link": "",
             "button_open_new_tab": false,
-            "media_type": "image",
-            "image": "shopify://shop_images/indian_4.webp"
+            "media_type": "image"
           }
         },
         "ws_recommended_slide_fjthyn": {
@@ -370,8 +369,7 @@
             "button_label": "Show Now",
             "button_link": "",
             "button_open_new_tab": false,
-            "media_type": "image",
-            "image": "shopify://shop_images/indian_2.webp"
+            "media_type": "image"
           }
         },
         "ws_recommended_slide_GKnDYX": {
@@ -383,8 +381,7 @@
             "button_label": "Show Now",
             "button_link": "",
             "button_open_new_tab": false,
-            "media_type": "image",
-            "image": "shopify://shop_images/indian_3.webp"
+            "media_type": "image"
           }
         }
       },
@@ -417,7 +414,6 @@
           "static": true,
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/carapace_4.webp",
             "link": "",
             "video_loop": true,
             "video_autoplay": false,
@@ -551,7 +547,6 @@
       ],
       "name": "t:names.product_hotspots",
       "settings": {
-        "image": "shopify://shop_images/2.webp",
         "toggle_overlay": false,
         "overlay_color": "#00000026",
         "overlay_style": "solid",
@@ -1456,8 +1451,11 @@
         "subheading": "Tag @sojosvision for a chance to be featured",
         "heading": "Honored to see icons shine in SOJOS",
         "text": "",
+        "layout_type": "slider",
+        "show_arrows": true,
         "columns_pc": 4,
         "columns_tablet": 3,
+        "columns_mobile": 2,
         "mobile_card_width": 82,
         "grid_gap": "20px",
         "image_ratio": 120,
